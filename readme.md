@@ -1,3 +1,6 @@
+>[!WARNING]
+>This project is finished and over, and will not be updated anymore.
+
 # Plant Quiz
 >[!NOTE]
 >This project is a dutch school project
